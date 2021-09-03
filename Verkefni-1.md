@@ -1,4 +1,4 @@
-## Verkefni 1
+
 ***
 
 1-1 Að búa til Logo
