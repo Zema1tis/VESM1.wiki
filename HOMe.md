@@ -8,4 +8,4 @@
 
 Verkefni 1, að búa til Logo (mynd)
 
-https://github.com/Zema1tis/VESM1/blob/main/Arduino_box.jpg
+![](https://github.com/Zema1tis/VESM1/blob/main/Arduino_box.jpg)
