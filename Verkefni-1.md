@@ -1,4 +1,4 @@
-
+Verkefni 1 info
 ***
 
 1-1 Að búa til Logo
