@@ -1,4 +1,4 @@
-Verkefni 1 info
+## Verkefni 1 [info](https://github.com/VESM1VS/H21-1/blob/master/Verkefni/verkefni1.md)
 ***
 
 1-1 Að búa til Logo
