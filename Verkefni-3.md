@@ -1,0 +1,1 @@
+Þetta er rafrás á veroborði (perfboard) sem inniheldur; led, viðnám, víra og takka.
