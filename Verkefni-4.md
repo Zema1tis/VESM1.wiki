@@ -1,1 +1,1 @@
-## **Fyrirmæli ** [verkefni 4](https://github.com/VESM1VS/H21-1/blob/master/Verkefni/verkefni4.md)
+## **Fyrirmæli** [verkefni 4](https://github.com/VESM1VS/H21-1/blob/master/Verkefni/verkefni4.md)
