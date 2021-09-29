@@ -1,4 +1,4 @@
-## Verkefni 1 [info](https://github.com/VESM1VS/H21-1/blob/master/Verkefni/verkefni1.md)
+## **Fyrirmæli** [Verkefni 1](https://github.com/VESM1VS/H21-1/blob/master/Verkefni/verkefni1.md)
 ***
 
 1. Að búa til Logo. Ég notaði Inkscape sem er frítt forrit, aðgengilegtað niðurhlaða á netinu.
