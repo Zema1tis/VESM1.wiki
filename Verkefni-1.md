@@ -1,9 +1,11 @@
 ## Verkefni 1 [info](https://github.com/VESM1VS/H21-1/blob/master/Verkefni/verkefni1.md)
 ***
 
-1-1 Að búa til Logo. Ég notaði Inkscape sem er frítt forrit aðgengilegt á netinu
+1. Að búa til Logo. Ég notaði Inkscape sem er frítt forrit, aðgengilegtað niðurhlaða á netinu.
+2. Eftir að hafa búið til logo-ið exportaði ég því sem PNG file inn á nýtt skjal þar sem ég hannaði
+> nafnspjaldið. Síðan vistaði ég nýja skjalið með nafnspjaldinu sem SVG og sendi það í laser skorningu. 
  
- ![](https://github.com/Zema1tis/VESM1/blob/main/Slogo.png)
+![](https://github.com/Zema1tis/VESM1/blob/main/Slogo.png)
 ![](https://github.com/Zema1tis/VESM1/blob/main/nafnspjald.jpg)
 
 ***
