@@ -1,0 +1,1 @@
+Verkefni 5 [upplýsingar](https://github.com/VESM1VS/H21-1/blob/master/Verkefni/verkefni5.md)
