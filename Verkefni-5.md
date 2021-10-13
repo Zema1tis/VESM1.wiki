@@ -4,7 +4,7 @@
 
 ### 5.1 Mótorar og hreyfingar.
 
-Svaraðu eftirfarandi:
+**Svaraðu eftirfarandi:**
 1. Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
 > Servo mótor getur verið stjórnaður en hefðbundin DC mótor hefur ekki þann kost.
 2. Hvernig er hægt að stjórna í hvora áttina DC mótor snýst án kóða?
@@ -12,7 +12,6 @@ Svaraðu eftirfarandi:
 ---
 
 ### 5.2 Servo mótors 
-Kynntu þér [Servo mótors](https://www.instructables.com/Servo-A-Go-Go/)
 
 1. Settu upp og keyrðu `sweep` kóðann á brauðbretti [Sweep leiðbeiningar](https://lastminuteengineers.com/servo-motor-arduino-tutorial/#arduino-code-sweep)
 > [Mitt Myndband](https://github.com/Zema1tis/VESM1/blob/main/Verkefni%205.2%20Sweep.mp4)
@@ -27,11 +26,7 @@ Kynntu þér [Servo mótors](https://www.instructables.com/Servo-A-Go-Go/)
 
 ### 5.3 Rafþéttar (e. capasitors) 
 
-Kynntu þér rafþétta (e. capasitors):
-1. [Capacitors](https://www.instructables.com/lesson/Capacitors-2/)
-2. [Circuit Playground: C is for Capacitor (myndband, 7 mín.)](https://learn.adafruit.com/circuit-playground-c-is-for-capacitor/video)
-
-Svaraðu eftirfarandi:
+**Svaraðu eftirfarandi:**
 1. Hver er munurinn á rafhlöðu og rafþétti?
 > Munurinn á rafhlöðu og rafþétti er sá að í rafhlöðu myndast raforka með efnahvörfum en í rafþétti er hleðsla geymd og viðhaldin í rafsviði.
 2. Hver er munurinn á Nonpolarized (NPD) og polarized (PD) þéttum?
@@ -46,17 +41,15 @@ Sometimes your servo may misbehave if you decide to run it directly from the Ard
 ---
 
 ### 5.4 Skrefamótorar (e. stepper motors) 
-Kynntu þér eftirfarandi
-1. [How does a Stepper Motor work? (6 mín myndband)](https://www.youtube.com/watch?v=eyqwLiowZiU) og [How to use Stepper motors (7 mín myndband)](https://youtu.be/bkqoKWP4Oy4). 
-1. [28BYJ-48 Stepper Motor](https://lastminuteengineers.com/28byj48-stepper-motor-arduino-tutorial/)
-
-Fylgdu [Arduino Built-in Stepper Library](https://lastminuteengineers.com/28byj48-stepper-motor-arduino-tutorial/#arduino-code-using-builtin-stepper-library) og settu upp á Breadboard. 
 
 #### Punktar:
 - [Mynd af tengingum](https://github.com/VESM1VS/Efni/blob/main/Myndir/pinout_steppermotor_keystudio.png)
 - 28BYJ-48 Stepper motor dregur 240mA
 - **EKKI** tengja stepper motor við 5V á Arduino, það getur skemmt Arduino.
 - Notaðu 5V batterí fyrir [ULN2003 Stepper Motor Driver](https://wiki.keyestudio.com/Ks0208_keyestudio_ULN2003_Stepper_Motor_Driver)
+
+
+**Ég var ekki með batterí heima þannig ég tengdi mótorinn við Arduino. Mótorinn snérist annaðhvort lítið í einu eða ekkert en tengingin virkaði.**
 
 > [Mitt Myndband](https://github.com/Zema1tis/VESM1/blob/main/Verkefni%205.4.mp4)
 
@@ -79,13 +72,11 @@ Fylgdu [kóðasýnidæmi með `AccelStepper` safni](https://lastminuteengineers.
 2. Hvað er átt við með ***stall current*** í rafmótorum?
 > "Stall current" er magn straums sem mótorinn dregur þegar hann stöðvast undir álagi.
 
-Bjargir: [DC Motors](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/dc-motors.html)
-
 ---
 
 ### 5.6
-Farið á þessa [síðu](https://www.robotshop.com/en/brushed-dc-motor-6v-11500rpm.html)
- finnið eftirfarandi:
+**Farið á þessa [síðu](https://www.robotshop.com/en/brushed-dc-motor-6v-11500rpm.html)**
+ **og finnið eftirfarandi:**
  - Á hvaða spennusviði vinnur hann?
 > 3 V - 12 V.
  - Hver er hámarkssnúningshraði RPM (m.v. 6V)?
@@ -100,35 +91,29 @@ Farið á þessa [síðu](https://www.robotshop.com/en/brushed-dc-motor-6v-11500
 ---
  
 ### 5.7
- Útskýrðu hugtakið snúningsvægi (torque).
+**Útskýrðu hugtakið snúningsvægi (torque).**
 > Kraftur sem beinist í hring (snýr hlutum) er þekktur sem snúningsvægi. Snúningsvægi er snúningskraftur.
- 
- Bjargir: [Classical Mechanics](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/classical-mechanics.html)
  
 ---
  
 ### 5.8
-Armur er 0,5m og neðan á honum er 0,1kg lóð, hvaða snúningsvægi verkar á hann?
-> 0,1kg *  9,8m/s2 * 0,5 = 0.49 Nm. Það þarf DC mótor sem er með meira tog en 0.49 Nm því annars lyftir hann þessu ekki aðeins heldur við (stall).
+**Armur er 0,5m og neðan á honum er 0,1kg lóð, hvaða snúningsvægi verkar á hann?**
+> 0,1kg *  9,8m/s2 * 0,5 = 0.49 Nm. 
 
-***Sýnið útreikninga***
+> Það þarf DC mótor sem er með meira tog en 0.49 Nm því annars lyftir hann þessu ekki aðeins heldur við (stall).
 
-Bjargir: [Mælieiningar](https://github.com/VESM1VS/Efni/blob/main/Kennsluefni/Mælieiningar.md), [Classical Mechanics](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/classical-mechanics.html)
- 
 ---
  
 ### 5.9
-Hve þungu lóði lyftir þetta talíukerfi?
+**Hve þungu lóði lyftir þetta talíukerfi?**
 > 5kg * 4 reipi = 20kg. 
  
 ![Talíukerfi](https://raw.githubusercontent.com/VESM1VS/Efni/main/Myndir/pulley.jpg)
 
-Bjargir: [The Pulley - Simple Machines (myndband, 11 mín.)](https://youtu.be/GAegAHnfkMs)
- 
 ---
  
 ### 5.10
-Skoðið myndina vel og svarið 2 spurningum
+**Skoðið myndina vel og svarið 2 spurningum**
  
 ![Gírar](https://raw.githubusercontent.com/VESM1VS/Efni/main/Myndir/girar.png)
 
@@ -141,17 +126,13 @@ Skoðið myndina vel og svarið 2 spurningum
 
 > 1000 RPM / 25 = 40 RPM.
 
-Bjargir: [Gear Ratios](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/gear-ratios.html), [Compound Gear Reduction](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/compound-gear-reduction.html)
- 
 ---
  
 ### 5.11
-Útskýrðu hvað þetta línurit sýnir okkur.
+**Útskýrðu hvað þetta línurit sýnir okkur.**
 > Línuritið sínir að straumur og togálag (torque load) eru hlutfallslega rétt. Meira togálag merkir meiri straumdráttur.
  
 ![mynd1](https://raw.githubusercontent.com/VESM1VS/Efni/main/Myndir/7.7.2%20Torque%20vs.%20Current%20Draw.png)
-
-Bjargir: [DC Motors](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/dc-motors.html)
  
 ---
 **Nemandi:**
