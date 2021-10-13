@@ -137,19 +137,11 @@ Bjargir: [Gear Ratios](https://curriculum.vexrobotics.com/curriculum/mechanical-
 ---
  
 ### 5.11
-Útskýrðu hvað þetta línurit sýnir okkur
+Útskýrðu hvað þetta línurit sýnir okkur.
+> Línuritið sínir að straumur og togálag (torque load) eru hlutfallslega rétt. Meira togálag merkir meiri straumdráttur.
  
 ![mynd1](https://raw.githubusercontent.com/VESM1VS/Efni/main/Myndir/7.7.2%20Torque%20vs.%20Current%20Draw.png)
 
 Bjargir: [DC Motors](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/dc-motors.html)
  
 ---
-
-## Námsmat og skil
-
-Búðu til í **private** Github Repository vefsíðu í wiki eða skrá með markdown sniði (.md).<br>
-Taktu saman eftirfarandi:
-
-- Tengla á myndbönd af verklegum verkefnum. Mundu að láta nafnið þitt og dagsetningu koma fram í myndbandinu.
-- Tengla á kóðaskrár sem þú notar í verklegum verkefnum (upload kóðaskrár).
-- Svör við öllum spurningunum.
