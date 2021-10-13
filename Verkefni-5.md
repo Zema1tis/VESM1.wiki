@@ -15,8 +15,14 @@ Svaraðu eftirfarandi:
 Kynntu þér [Servo mótors](https://www.instructables.com/Servo-A-Go-Go/)
 
 1. Settu upp og keyrðu `sweep` kóðann á brauðbretti [Sweep leiðbeiningar](https://lastminuteengineers.com/servo-motor-arduino-tutorial/#arduino-code-sweep)
+> [Mitt Myndband](https://github.com/Zema1tis/VESM1/blob/main/Verkefni%205.2%20Sweep.mp4)
+
+> [Minn Kóði](https://github.com/Zema1tis/VESM1/blob/main/Code_Sweep.ino)
+
 2. Settu upp og keyrðu `Knob` kóðann á brauðbretti [Controlling Servo with a Potentiometer](https://lastminuteengineers.com/servo-motor-arduino-tutorial/#controlling-servo-with-a-potentiometer)
-> Okei
+> [Mitt Myndband](https://github.com/Zema1tis/VESM1/blob/main/Verkefni%205.2%20Knob.mp4)
+
+> [Minn Kóði](https://github.com/Zema1tis/VESM1/blob/main/Code_Knob.ino)
 ---
 
 ### 5.3 Rafþéttar (e. capasitors) 
@@ -51,7 +57,10 @@ Fylgdu [Arduino Built-in Stepper Library](https://lastminuteengineers.com/28byj4
 - 28BYJ-48 Stepper motor dregur 240mA
 - **EKKI** tengja stepper motor við 5V á Arduino, það getur skemmt Arduino.
 - Notaðu 5V batterí fyrir [ULN2003 Stepper Motor Driver](https://wiki.keyestudio.com/Ks0208_keyestudio_ULN2003_Stepper_Motor_Driver)
-> Okei
+
+> [Mitt Myndband](https://github.com/Zema1tis/VESM1/blob/main/Verkefni%205.4.mp4)
+
+> [Minn Kóði](https://github.com/Zema1tis/VESM1/blob/main/Code_StepperMotor.ino)
 ---
 
 <!--
