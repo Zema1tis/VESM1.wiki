@@ -1,4 +1,4 @@
-**Fyrirmæli[Verkefni 5](https://github.com/VESM1VS/H21-1/blob/master/Verkefni/verkefni5.md)**
+## **Fyrirmæli [Verkefni 5](https://github.com/VESM1VS/H21-1/blob/master/Verkefni/verkefni5.md)**
 
 ***
 
