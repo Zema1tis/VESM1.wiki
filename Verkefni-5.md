@@ -154,3 +154,6 @@ Bjargir: [Gear Ratios](https://curriculum.vexrobotics.com/curriculum/mechanical-
 Bjargir: [DC Motors](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/dc-motors.html)
  
 ---
+**Nemandi:**
+## **Saulius Saliamonas**
+***
