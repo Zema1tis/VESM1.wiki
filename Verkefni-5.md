@@ -78,11 +78,16 @@ Bjargir: [DC Motors](https://curriculum.vexrobotics.com/curriculum/speed-power-t
 Farið á þessa [síðu](https://www.robotshop.com/en/brushed-dc-motor-6v-11500rpm.html)
  finnið eftirfarandi:
  - Á hvaða spennusviði vinnur hann?
+> 3 V - 12 V.
  - Hver er hámarkssnúningshraði RPM (m.v. 6V)?
+> 11,500 RPM (snúningar á mínútu).
  - Hver er lausagangs straumur (free run current) við 6V?
+> 70 mA.
  - Hver er hámarksstraumur (stall current) við 6V?
+> 800 mA.
  - Hver er þvermál öxuls?
- 
+> 2 mm.
+
 ---
  
 ### 5.7
