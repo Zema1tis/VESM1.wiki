@@ -4,14 +4,11 @@
 
 ### 5.1 Mótorar og hreyfingar.
 
-Kynntu þér eftirfarandi: 
-1. [Motors and Motion](https://www.instructables.com/Motors-and-Motion/) 
-1. [How does an Electric Motor work? (DC Motor)](https://www.youtube.com/watch?v=CWulQ1ZSE3c)
-
 Svaraðu eftirfarandi:
 1. Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
-1. Hvernig er hægt að stjórna í hvora áttina DC mótor snýst án kóða?
-
+> Servo mótor getur verið stjórnaður en hefðbundin DC mótor hefur ekki þann kost.
+2. Hvernig er hægt að stjórna í hvora áttina DC mótor snýst án kóða?
+> Það er hægt að breyta um stefnu DC mótors með gírum eða trissum (gears or pulleys).
 ---
 
 ### 5.2 Servo mótors 
@@ -19,19 +16,22 @@ Kynntu þér [Servo mótors](https://www.instructables.com/Servo-A-Go-Go/)
 
 1. Settu upp og keyrðu `sweep` kóðann á brauðbretti [Sweep leiðbeiningar](https://lastminuteengineers.com/servo-motor-arduino-tutorial/#arduino-code-sweep)
 2. Settu upp og keyrðu `Knob` kóðann á brauðbretti [Controlling Servo with a Potentiometer](https://lastminuteengineers.com/servo-motor-arduino-tutorial/#controlling-servo-with-a-potentiometer)
-
+> Okei
 ---
 
 ### 5.3 Rafþéttar (e. capasitors) 
 
 Kynntu þér rafþétta (e. capasitors):
 1. [Capacitors](https://www.instructables.com/lesson/Capacitors-2/)
-1. [Circuit Playground: C is for Capacitor (myndband, 7 mín.)](https://learn.adafruit.com/circuit-playground-c-is-for-capacitor/video)
+2. [Circuit Playground: C is for Capacitor (myndband, 7 mín.)](https://learn.adafruit.com/circuit-playground-c-is-for-capacitor/video)
 
 Svaraðu eftirfarandi:
 1. Hver er munurinn á rafhlöðu og rafþétti?
-1. Hver er munurinn á Nonpolarized (NPD) og polarized (PD) þéttum?
-1. Afhverju er heppilegt að nota rafþéttir með mótor?
+> Munurinn á rafhlöðu og rafþétti er sá að í rafhlöðu myndast raforka með efnahvörfum en í rafþétti er hleðsla geymd og viðhaldin í rafsviði.
+2. Hver er munurinn á Nonpolarized (NPD) og polarized (PD) þéttum?
+> Polirized rafþétti hefur "+" vír sem á að vera tengdur við raforku og "-" vír sem á að vera tengur við jörð. Nonpolarized rafþétti er einnig með tvo víra en þeir eru hlutlausir (tengjast bæði + og -).
+3. Afhverju er heppilegt að nota rafþéttir með mótor?
+> Með rafþétti er auðveldara að starta snúning mótorsins þar sem mótorinn þarf miklu meiri raforku í upphafi og rafþétti getur leyst mikla orku á stuttum tíma sem gerir málið heppilegt.
 
 <!--
 Sometimes your servo may misbehave if you decide to run it directly from the Arduino. The reason for this is that the servo draws considerable power, especially during start-up, and this can cause the Arduino board to reset.
@@ -51,7 +51,7 @@ Fylgdu [Arduino Built-in Stepper Library](https://lastminuteengineers.com/28byj4
 - 28BYJ-48 Stepper motor dregur 240mA
 - **EKKI** tengja stepper motor við 5V á Arduino, það getur skemmt Arduino.
 - Notaðu 5V batterí fyrir [ULN2003 Stepper Motor Driver](https://wiki.keyestudio.com/Ks0208_keyestudio_ULN2003_Stepper_Motor_Driver)
-
+> Okei
 ---
 
 <!--
@@ -66,7 +66,9 @@ Fylgdu [kóðasýnidæmi með `AccelStepper` safni](https://lastminuteengineers.
 
 ### 5.5 
 1. Hvað er átt við með ***free current*** í rafmótorum?
+> "Free current" er magn straums sem mótorinn dregur þegar hann er undir engu álagi.
 2. Hvað er átt við með ***stall current*** í rafmótorum?
+> "Stall current" er magn straums sem mótorinn dregur þegar hann stöðvast undir álagi.
 
 Bjargir: [DC Motors](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/dc-motors.html)
 
