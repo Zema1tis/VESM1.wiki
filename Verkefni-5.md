@@ -92,13 +92,15 @@ Farið á þessa [síðu](https://www.robotshop.com/en/brushed-dc-motor-6v-11500
  
 ### 5.7
  Útskýrðu hugtakið snúningsvægi (torque).
+> Kraftur sem beinist í hring (snýr hlutum) er þekktur sem snúningsvægi. Snúningsvægi er snúningskraftur.
  
  Bjargir: [Classical Mechanics](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/classical-mechanics.html)
  
 ---
  
 ### 5.8
-Armur er 0,5m og neðan á honum er 0,1kg lóð, hvaða snúningsvægi verkar á hann? 
+Armur er 0,5m og neðan á honum er 0,1kg lóð, hvaða snúningsvægi verkar á hann?
+> 0,1kg *  9,8m/s2 * 0,5 = 0.49 Nm. Það þarf DC mótor sem er með meira tog en 0.49 Nm því annars lyftir hann þessu ekki aðeins heldur við (stall).
 
 ***Sýnið útreikninga***
 
@@ -108,6 +110,7 @@ Bjargir: [Mælieiningar](https://github.com/VESM1VS/Efni/blob/main/Kennsluefni/M
  
 ### 5.9
 Hve þungu lóði lyftir þetta talíukerfi?
+> 5kg * 4 reipi = 20kg. 
  
 ![Talíukerfi](https://raw.githubusercontent.com/VESM1VS/Efni/main/Myndir/pulley.jpg)
 
@@ -121,7 +124,13 @@ Skoðið myndina vel og svarið 2 spurningum
 ![Gírar](https://raw.githubusercontent.com/VESM1VS/Efni/main/Myndir/girar.png)
 
 1. Hvert er snúningsvægi út ef snúningsvægi mótors er 1Nm ?
-1. Hver er snúningshraði út ef snúningshraði mótors er 1000 RPM ?
+> Compound Gear Reduction = Reduction 1 x Reduction 2 = (60 / 12) x (60 / 12) = (5) x (5) = 25.
+
+> 1 Nm * 25 = 25 Nm.
+2. Hver er snúningshraði út ef snúningshraði mótors er 1000 RPM ?
+> Compound Gear Reduction = Reduction 1 x Reduction 2 = (60 / 12) x (60 / 12) = (5) x (5) = 25.
+
+> 1000 RPM / 25 = 40 RPM.
 
 Bjargir: [Gear Ratios](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/gear-ratios.html), [Compound Gear Reduction](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/compound-gear-reduction.html)
  
